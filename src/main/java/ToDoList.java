@@ -31,7 +31,7 @@ public class ToDoList {
             System.out.println("0 - Sair");
 
             // print NÃO quebra linha: o cursor fica na frente para o usuário digitar
-            System.out.print("Escolha: ");
+            System.out.print("Escolha:  ");
 
             // Lê um número inteiro digitado pelo usuário e guarda em 'opcao'
             opcao = scanner.nextInt();
