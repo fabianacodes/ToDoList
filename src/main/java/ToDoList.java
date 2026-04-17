@@ -46,7 +46,7 @@ public class ToDoList {
             if (opcao == 1) {
 
                 // Pede a descrição da tarefa (texto)
-                System.out.print("Digite a tarefa: ");
+                System.out.print("Digite a tarefa:  ");
 
                 // Lê a linha inteira (texto) digitada pelo usuário
                 String tarefa = scanner.nextLine();
