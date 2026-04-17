@@ -55,7 +55,7 @@ public class ToDoList {
                 tarefas.add(tarefa);
 
                 // Mensagem de confirmação
-                System.out.println("✅ Tarefa adicionada!");
+                System.out.println("✅ =Tarefa adicionada!");
 
                 // ======= Opção 2: Listar tarefas =======
             } else if (opcao == 2) {
