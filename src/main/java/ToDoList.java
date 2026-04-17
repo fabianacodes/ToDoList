@@ -65,7 +65,7 @@ public class ToDoList {
                     System.out.println("📭 Nenhuma tarefa cadastrada.");
 
                 } else {
-                    System.out.println("📋 Suas tarefas:");
+                    System.out.println("📋Suas tarefas:");
 
                     // Percorre a lista do índice 0 até o último índice
                     // tarefas.size() = quantidade de itens na lista
